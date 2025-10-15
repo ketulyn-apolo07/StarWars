@@ -1,0 +1,81 @@
+body {
+    /*define uma imagem como plano de fundo */
+    background-image: url("img/space.jpg");
+    /*faz a imagem ocupar todo o espaco da tela */
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+#site {
+    /*ocupa 50% da largura da tela */
+    width: 50%;
+    /*centraliza a DIV no meio da pagina */
+    text-align: center;
+    margin: 0 auto;
+    /*altera a cor de fundo */
+    background-color: black;
+    /*altera a cor da fonte */
+    color:white;
+}
+#cabecalho {
+    background-image: url("img/header.jpg");
+    /*faz a imagem ocupar todo o espaco da DIV #cabecalho */
+    background-repeat: no-repeat;
+    background-size: 100%;
+    /*centraliza a imagem verticalmente */
+    background-position-y: center;
+    /*define a altura do cabecalho */
+    height: 220px;
+}
+#menu ul {
+    margin: 0;
+    padding: 0;
+}
+#menu ul li {
+    /*remove a bolotinha da lista */
+    list-style-type: none;
+    background-color: black;
+    /* faz os itens da lista ficarem lado a lado */
+    float: left;
+    /*como temos 5 itens, faz cada item ocupar 20% da largura do menu,totalizando 100% */
+    width: 20%;
+    /* aumenta o espaçamento vertical */
+    padding: 5px 0;
+}
+#menu ul li:hover {
+    /*altera a cor do fundo ao passar o mouse sob o item de menu */
+    background-color: #2E2E2E;
+    /*adiciona o efeito de transição durante a troca de cor de fundo do item de menu */
+    transition: background-color 1s;
+}
+#menu ul li a {
+    /*altera a cor dos links para amarelo */
+    color:gold;
+    /*remove o subklinhado */
+    text-decoration: none;
+    /*aumenta o tamanho da fonte */
+    font-Size: 25px;
+    /*torna o link clicavel em qaulquer espaço dentro do item de menu */
+    display: block;
+}
+#artigo {
+    /*aumenta o espaçamento do texto entre as laterais do #site */
+    padding-right: 15px;
+    padding-left: 15px;
+}
+#imagens {
+    /*aumenta o espaçamento no rodape (abaixo) as imagens */
+    padding-bottom: 25px;
+}
+#imagens img {
+    /*diminui a largura das imagens para 30% da largura cada, totalizando 90% da largura total da DIV #site */
+    width: 30%;
+    /*alinha as imagens igualmente 30% da margem */
+}
+#imagens a {
+    /*aumenta o espaçamento horizontal entre as fotos */
+    padding-right: 25px;
+}
+#imagens a:last-child {
+    /*remove o espaçamento a direita da ultima imagem */
+    padding-right: 0;
+}
